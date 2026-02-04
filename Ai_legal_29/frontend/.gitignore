@@ -1,24 +1,80 @@
-# Logs
-logs
-*.log
+# ===============================
+# Environment / Secrets
+# ===============================
+.env
+*.env
+.env.local
+.env.*.local
+
+# ===============================
+# Node / React
+# ===============================
+node_modules/
+dist/
+dist-ssr/
+build/
+*.local
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
 
-# Editor directories and files
+# ===============================
+# Python Cache / AI Cache
+# ===============================
+.cache/
+cache/
+*.pkl
+*.joblib
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+__MACOSX
+Thumbs.db
+
+# ===============================
+# Editor / IDE
+# ===============================
 .vscode/*
 !.vscode/extensions.json
-.idea
-.DS_Store
+.idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
-*.sw?
+*.swp
+*.swo
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+
+# ===============================
+# Testing
+# ===============================
+.coverage
+pytest_cache/
+
+# ===============================
+# Misc
+# ===============================
+*.sqlite3
+*.db
